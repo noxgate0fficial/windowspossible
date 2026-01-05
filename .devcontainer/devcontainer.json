@@ -1,0 +1,32 @@
+{
+  "name": "Windows in Codespaces",
+  "image": "ghcr.io/dockur/windows",
+  "forwardPorts": [8006],
+  "customizations": {
+    "codespaces": {
+      "openExtensions": ["ms-vscode.browser-preview"]
+    }
+  },
+  "containerEnv": {
+    "VERSION": "11",
+    "RAM_SIZE": "8G",
+    "CPU_CORES": "4"
+  },
+  "runArgs": ["--device=/dev/kvm", "--cap-add=NET_ADMIN"]
+}
+{
+  "name": "Windows in Codespaces",
+  "image": "ghcr.io/dockur/windows",
+  "forwardPorts": [8006],
+  "customizations": {
+    "codespaces": {
+      "openExtensions": ["ms-vscode.browser-preview"]
+    }
+  },
+  "containerEnv": {
+    "VERSION": "11",
+    "RAM_SIZE": "8G",
+    "CPU_CORES": "4"
+  },
+  "runArgs": ["--device=/dev/kvm", "--cap-add=NET_ADMIN"]
+}
