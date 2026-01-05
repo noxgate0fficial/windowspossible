@@ -9,7 +9,7 @@
   },
   "containerEnv": {
     "VERSION": "11",
-    "RAM_SIZE": "8G",
+    "RAM_SIZE": "15G",
     "CPU_CORES": "4"
   },
   "runArgs": ["--device=/dev/kvm", "--cap-add=NET_ADMIN"]
